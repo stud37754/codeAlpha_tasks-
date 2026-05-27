@@ -2,13 +2,6 @@
 
 This app detects objects in an uploaded video with Ultralytics YOLO, draws bounding boxes on the detected objects, and exports an annotated video.
 
-## What Changed
-
-- Replaced the Tkinter GUI with a Streamlit app.
-- Draws bounding boxes, class names, and confidence scores on detected objects.
-- Filters weak one-frame detections by requiring an object class to appear in multiple analysed frames.
-- Shows confirmed detections separately from low-evidence detections that were filtered out.
-- Lets you tune confidence, IoU, frame stride, image size, model size, and class filters.
 
 ## Install
 
