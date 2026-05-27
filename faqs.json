@@ -1,0 +1,62 @@
+[
+  {
+    "question": "What is AI or artificial intelligence?",
+    "answer": "Artificial intelligence is the field of computer science that builds systems capable of performing tasks that usually require human intelligence, such as understanding language, recognizing images, making decisions, and learning from data."
+  },
+  {
+    "question": "What is machine learning?",
+    "answer": "Machine learning is a branch of AI where algorithms learn patterns from data and use those patterns to make predictions or decisions without being explicitly programmed for every rule."
+  },
+  {
+    "question": "What is deep learning?",
+    "answer": "Deep learning is a machine learning approach that uses neural networks with many layers to learn complex patterns from large datasets."
+  },
+  {
+    "question": "What is natural language processing?",
+    "answer": "Natural language processing, or NLP, helps computers understand, process, and generate human language. Chatbots, translators, summarizers, and sentiment analyzers use NLP."
+  },
+  {
+    "question": "What is a chatbot?",
+    "answer": "A chatbot is a software application that interacts with users through conversation. It can answer questions, provide support, or guide users through a task."
+  },
+  {
+    "question": "How does this FAQ chatbot find an answer?",
+    "answer": "This chatbot cleans and tokenizes the user question, compares it with stored FAQ questions using cosine similarity, and returns the answer from the most similar FAQ."
+  },
+  {
+    "question": "What is cosine similarity?",
+    "answer": "Cosine similarity measures how close two text vectors are by comparing their direction. A higher score means the two questions are more similar in meaning or wording."
+  },
+  {
+    "question": "What is tokenization?",
+    "answer": "Tokenization splits text into smaller units called tokens, usually words. It is one of the first preprocessing steps in NLP."
+  },
+  {
+    "question": "What are stop words?",
+    "answer": "Stop words are common words such as 'the', 'is', and 'and'. They are often removed during preprocessing because they usually add little meaning for similarity matching."
+  },
+  {
+    "question": "What is text preprocessing?",
+    "answer": "Text preprocessing converts raw text into a cleaner form for analysis. Common steps include lowercasing, removing punctuation, tokenizing, removing stop words, and stemming."
+  },
+  {
+    "question": "What is stemming?",
+    "answer": "Stemming reduces words to their base form. For example, 'learning', 'learned', and 'learns' can be reduced to a common root like 'learn'."
+  },
+  {
+    "question": "Can I add more FAQs to this chatbot?",
+    "answer": "Yes. Add more question and answer objects to the faqs.json file, restart the Flask server, and the chatbot will include them in matching."
+  },
+  {
+    "question": "What is the difference between AI and machine learning?",
+    "answer": "AI is the broader goal of making machines behave intelligently. Machine learning is one method used to achieve AI by learning patterns from data."
+  },
+  {
+    "question": "What are common applications of AI?",
+    "answer": "Common AI applications include virtual assistants, recommendation systems, fraud detection, medical diagnosis support, autonomous vehicles, translation, and customer support chatbots."
+  },
+  {
+    "question": "Why is data important in AI?",
+    "answer": "Data is important because AI models learn patterns from examples. Better quality and more relevant data usually help models perform more accurately."
+  }
+]

@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FAQ Chatbot</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="chat-panel" aria-label="FAQ chatbot">
+        <header class="chat-header">
+          <div>
+            <p class="eyebrow">Task 2</p>
+            <h1>FAQ Chatbot</h1>
+          </div>
+          <span class="status">NLP + cosine similarity</span>
+        </header>
+
+        <div id="chatMessages" class="chat-messages" aria-live="polite">
+          <div class="message bot">
+            <p>Hello! Ask me about AI, machine learning, NLP, preprocessing, or how this chatbot works.</p>
+          </div>
+        </div>
+
+        <form id="chatForm" class="chat-form">
+          <input
+            id="questionInput"
+            type="text"
+            autocomplete="off"
+            placeholder="Type your FAQ question..."
+            required
+          />
+          <button type="submit">Send</button>
+        </form>
+      </section>
+
+      <aside class="faq-panel" aria-label="Available FAQ questions">
+        <h2>Try These</h2>
+        <div id="faqList" class="faq-list"></div>
+      </aside>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
